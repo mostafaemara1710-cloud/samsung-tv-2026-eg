@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#000000"/>
+  <rect x="72" y="124" width="368" height="224" fill="#000000" stroke="#FFFFFF" stroke-width="16"/>
+  <text x="256" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="60" fill="#FFFFFF" letter-spacing="4">SAMSUNG</text>
+  <text x="256" y="294" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="44" fill="#D4D4D8">TV 2026</text>
+  <rect x="190" y="368" width="132" height="18" fill="#FFFFFF"/>
+  <rect x="136" y="398" width="240" height="18" fill="#FFFFFF"/>
+</svg>
